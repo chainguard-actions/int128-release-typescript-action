@@ -4,8 +4,13 @@
   "version": "v1.88.0",
   "commit_sha": "cd3a5b247d6f6b88a9473305a733d2b80f96a906",
   "url": "https://github.com/int128/release-typescript-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/int128/release-typescript-action/v1.88.0/sha256-9cdebf7aacc9f7201618b1b94b147634f4a329fad9363186f963f261b685d0c8.tar.gz",
+    "sha256": "9cdebf7aacc9f7201618b1b94b147634f4a329fad9363186f963f261b685d0c8",
+    "size_bytes": 1269914
+  }
 }
